@@ -1,0 +1,50 @@
+# Compiled simulation files
+sim
+*.out
+*.o
+
+# Waveform dumps
+*.vcd
+*.lxt
+*.fst
+
+# ModelSim
+work/
+transcript
+vsim.wlf
+*.log
+
+# Quartus (Intel FPGA)
+*.qpf
+*.qsf
+db/
+incremental_db/
+output_files/
+*.sof
+*.pof
+*.jdi
+*.map
+*.pin
+*.sum
+*.rpt
+
+# Vivado (Xilinx FPGA)
+*.xpr
+*.bit
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.srcs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
